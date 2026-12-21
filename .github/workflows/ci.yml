@@ -33,6 +33,6 @@ jobs:
         java-version: ${{matrix.java}}
         distribution: zulu
     - uses: coursier/cache-action@v9.0.1
-    - uses: sbt/setup-sbt@v1.5.16
+    - uses: sbt/setup-sbt@v1.6.1
     - shell: bash
       run: sbt -v "+ test"
