@@ -12,7 +12,7 @@ jobs:
     steps:
     - name: Generate token
       id: generate_token
-      uses: actions/create-github-app-token@v3.4.0
+      uses: actions/create-github-app-token@v3.5.0
       with:
         client-id: 89839
         private-key: ${{ secrets.NSCALA_TIME_BOT_KEY }}
